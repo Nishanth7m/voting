@@ -1,0 +1,25 @@
+# Git
+.git
+.gitignore
+
+# Node
+frontend/node_modules
+frontend/.vite
+
+# Python
+__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+.coverage
+htmlcov/
+
+# Env files — NEVER bake secrets into image
+.env
+.env.local
+.env.production
+
+# Dev files
+*.md
+.DS_Store
+Thumbs.db
